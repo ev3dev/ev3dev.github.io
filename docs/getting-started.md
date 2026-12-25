@@ -276,25 +276,28 @@ you're good to go!
 
 {% include /style/begin-section.html bg="dark" %}
 
-## Step 6.1: Optional: Update `apt`
+## Step 6.1: Optional: Fix `apt` on older EV3 images
 
-Currently, the image file downloaded from step 1 was built in 2020.
-`apt` does not work out of the box.
+You can skip this step if you downloaded the EV3 image from step 1 on or after
+2026-12-24. To check which image you have, run `cat /etc/ev3dev-release`. The
+date is at the end of the name.
 
 Debian has moved the packages for this release (stretch) to its archive server,
-so `/etc/apt/sources.list` needs to be changed to match [this file][SourcesList].
-You will know you need this if `sudo apt update` prints errors mentioning
+so `apt` does not work out of the box on older images. You will know you have
+this problem if `sudo apt update` prints errors mentioning
 `httpredir.debian.org`.
 
-To fix it, copy and paste the following into the SSH shell and press
-<kbd>Enter</kbd>. It saves a backup of the old file as
-`/etc/apt/sources.list.bak`, writes the new one, and then updates the package
-lists:
+The easiest fix is to flash the current image. This erases your SD card, so save
+your programs first. If you want to keep your existing EV3 card instead, copy and
+paste the following into the SSH shell and press <kbd>Enter</kbd>. It saves a
+backup of the old file as `/etc/apt/sources.list.bak`, writes
+[the new one][SourcesList], and then updates the package lists:
 
 ```sh
 sudo cp /etc/apt/sources.list /etc/apt/sources.list.bak
 sudo tee /etc/apt/sources.list > /dev/null << 'EOF'
 deb http://archive.debian.org/debian stretch main contrib non-free
+deb http://archive.debian.org/debian-security stretch/updates main contrib non-free
 deb http://archive.ev3dev.org/debian stretch main
 EOF
 sudo apt update
@@ -302,6 +305,10 @@ sudo apt update
 
 If `apt update` finishes without errors, you can now install packages with
 `sudo apt install <package>`.
+
+Do not use this on a Raspberry Pi or BeagleBone. Those images need different
+package sources.
+{: .alert .alert-warning }
 
 
 ## Step 7: Choose a programming language and write some code
