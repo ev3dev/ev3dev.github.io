@@ -2,7 +2,7 @@
 var releaseCacheTimeMillis = 20 * 60 * 1000;
 
 var releasePlatformRegexes = {
-    ev3: "ev3dev-stretch-ev3-generic-[\\d-]+\\.zip",
+    ev3: "ev3dev-stretch-ev3-generic-[\\d-]+\\.(zip|img\\.xz)",
     rpi: "ev3dev-stretch-rpi-generic-[\\d-]+\\.zip",
     rpi2: "ev3dev-stretch-rpi2-generic-[\\d-]+\\.zip",
     bone: "ev3dev-stretch-bone-generic-[\\d-]+\\.zip",
