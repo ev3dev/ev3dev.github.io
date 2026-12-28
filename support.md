@@ -94,17 +94,6 @@ Learn more about [writing on GitHub]{:target="_blank"}.
 
 {% include /style/end-panel.html %}
 
-Gitter
-------
-
-[gitter.im] is an online chat service that works in conjunction with GitHub. We
-monitor our Gitter room and are happy to provide support in live chat.
-
-**This is the recommended means of live chat support for ev3dev.**
-
-If you have a GitHub, GitLab or Twitter account, come say hello at <https://gitter.im/ev3dev/chat>.
-
-[gitter.im]: https://gitter.im
 [GitHub Issues]: https://help.github.com/articles/about-issues/
 [ev3dev-lang-python]: https://github.com/rhempel/ev3dev-lang-python
 [ev3dev-lang-python-issues]: https://github.com/rhempel/ev3dev-lang-python/issues
