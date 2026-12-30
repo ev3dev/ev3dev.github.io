@@ -45,6 +45,8 @@ First, here are the things you need before starting:
 <div class="text-center">
 <!-- <a data-release-link-platform="ev3_beta" class="btn btn-lg btn-default"><span class="glyphicon glyphicon-download-alt"></span> Download ev3dev-buster beta for LEGO MINDSTORMS EV3</a>
 <br/><br/> -->
+<a class="btn btn-lg btn-default" href="/news/2026/12/29/ev3dev-trixie-beta-1/"><img src="/images/new-badge.svg" alt="New:" style="width: 56px; height: 56px; margin: -16px 6px -16px -16px;" />ev3dev-trixie beta 1</a>
+<br/><br/>
 <a data-release-link-platform="ev3" class="btn btn-lg btn-primary"><span class="glyphicon glyphicon-download-alt"></span> Download ev3dev-stretch for LEGO MINDSTORMS EV3</a>
 <br/><br/>
 <h2 class="centered-light-heading"> Other platforms </h2>

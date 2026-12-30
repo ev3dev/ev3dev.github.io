@@ -48,6 +48,12 @@ redirect_from: /download/
             </a>
         </div> -->
         <div class="margin-bottom-md">
+            <a class="btn btn-lg btn-default" href="/news/2026/12/29/ev3dev-trixie-beta-1/">
+                <img src="/images/new-badge.svg" alt="New:" style="width: 56px; height: 56px; margin: -16px 6px -16px -16px;" />
+                ev3dev-trixie beta 1
+            </a>
+        </div>
+        <div class="margin-bottom-md">
             <a data-release-link-platform="ev3" class="btn btn-lg btn-primary" href="https://github.com/ev3dev/ev3dev/releases">
                 <span class="glyphicon glyphicon-download-alt"></span>
                 Download ev3dev-stretch for EV3
