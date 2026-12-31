@@ -89,18 +89,20 @@ if you do not want to lose them!
 
 Now it's time to write the image to the card.
 
-1. Download and install [Etcher v17](https://github.com/balena-io/etcher/releases/tag/v1.17.0)
+1. Download and install [Etcher](https://etcher.io/).
 
-   **Newer versions are broken and don't work with the ev3dev image!**
-   
+   **Raspberry Pi and BeagleBone only:** extract the `.zip` file first and
+   select the `.img` file in Etcher. Newer versions of Etcher fail to validate
+   the `.zip` file. This also applies to EV3 images from before 2026-12-24.
+
 2. Launch Etcher after it has finished installing.
 
    {% include /util/screenshot.html source="/images/etcher/home.png" caption="Etcher home screen" width="600px" %}
 
 3. Click the "Select image" button and browse to the folder where you
    downloaded an ev3dev release. Select the file that you downloaded.
-   The release can be a `.img.zip` or `.img.xz`; whichever
-   you have will work with Etcher.
+   The release can be a `.zip` or `.img.xz`, or the `.img` file if you
+   extracted it in step 1.
 
    {% include /util/screenshot.html source="/images/etcher/image-selected.png" caption="Image chosen in Etcher" width="600px" %}
 
